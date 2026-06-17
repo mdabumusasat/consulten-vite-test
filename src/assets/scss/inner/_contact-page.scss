@@ -1,0 +1,113 @@
+/***
+
+====================================================================
+        Contact
+====================================================================
+
+***/
+.contact-details {
+  .sec-title {
+    h2 {
+      color: var(--headings-color);
+      margin-bottom: 40px;
+    }
+  }
+}
+.contact-details__info {
+  position: relative;
+  display: block;
+  margin-top: 41px;
+  li {
+    position: relative;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    @include media-breakpoint-down(sm){
+      align-items: start;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .icon {
+      flex-shrink: 0;
+      height: 80px;
+      width: 80px;
+      background-color: var(--theme-color1);
+      color: var(--theme-color1-text-color);
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: center;
+      -ms-flex-align: center;
+      align-items: center;
+      -webkit-box-pack: center;
+      -ms-flex-pack: center;
+      justify-content: center;
+      @include transition(all 400ms ease);
+      span {
+        font-size: 25px;
+        @include transition(all 400ms ease);
+      }
+    }
+    &:hover {
+      .icon {
+        background-color: var(--theme-color2);
+        color: var(--theme-color2-text-color);
+      }
+      .text {
+        a {
+          color: var(--notech-base);
+          span {
+            color: var(--notech-gray);
+          }
+        }
+      }
+    }
+    .text {
+      margin-left: 30px;
+      @include media-breakpoint-down(sm){
+        margin-left: 0;
+      }
+      p {
+        font-size: 14px;
+        line-height: 24px;
+      }
+      a {
+        font-size: 18px;
+        color: var(--notech-black);
+        @include transition(all 400ms ease);
+      }
+      span {
+        font-size: 20px;
+        color: var(--notech-black);
+      }
+      h6 {
+        color: var(--headings-color);
+      }
+    }
+  }
+  li+li {
+    margin-top: 19px;
+  }
+}
+.map{
+  height: 550px;
+}
+.contact-details {
+  .theme-btn {
+    background-color: var(--theme-color-black);
+    color: var(--theme-color-white);
+    padding: 16px 30px;
+  }
+  .sec-title{
+    margin-bottom: 30px;
+    .title{
+      color: var(--theme-color2);
+      font-size: var(--h2-font-size);
+      font-weight: var(--h2-font-weight);
+      line-height: var(--line-height-heading);
+    }
+  }
+}

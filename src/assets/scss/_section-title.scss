@@ -1,0 +1,247 @@
+/*** 
+
+====================================================================
+Section Title
+====================================================================
+
+***/
+
+.section-title {
+    position: relative;
+    @include media-breakpoint-down(xxs) {
+        text-align: center;
+    }
+    .sub-title {
+        display: inline-flex;
+        padding: 10px 20px 10px 20px;
+        align-items: center;
+        gap: 10px;
+        border-radius: 20px;
+        background-color: var(--theme-color-light);
+        position: relative;
+        &.sub-title-white {
+            background-color: var(--theme-color-white);
+        }
+        &.sub-title-black {
+            background-color: var(--theme-color-black);
+        }
+        .dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--theme-color3);
+            position: relative;
+            border-radius: 50%;
+        }
+        span {
+            color: var(--text-color);
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: normal;
+            text-transform: uppercase;
+        }
+    }
+    .title {
+        color: var(--theme-color2);
+        font-size: 50px;
+        font-weight: 600;
+        line-height: 1.2;
+        letter-spacing: -1px;
+        text-transform: capitalize;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        @include media-breakpoint-down(sm) {
+            font-size: 40px;
+        }
+        @include media-breakpoint-down(xxs) {
+            font-size: 35px;
+            text-align: center;
+        }
+    }
+    &.ma-section-title {
+        .sub-title {
+            padding: 5px 20px 5px;
+            background-color: #ecf9ff;
+            .dot {
+                width: auto;
+                height: auto;
+                background-color: transparent;
+                color: var(--theme-color1);
+            }
+        }
+        .title {
+            color: var(--theme-color3);
+            font-size: 50px;
+            font-weight: 700;
+            text-transform: none;
+            @include media-breakpoint-down(md) {
+                font-size: 35px;
+                line-height: 50px;
+            }
+        }
+    }
+}
+
+.seo-section-title {
+    position: relative;
+    .sub-title {
+        display: inline-flex;
+        padding: 13px 20px 11px 20px;
+        align-items: center;
+        gap: 10px;
+        border-radius: 20px;
+        background-color: var(--border-color1-rgba);
+        position: relative;
+        .dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--theme-color1);
+            position: relative;
+            border-radius: 50%;
+        }
+        span {
+            color: var(--theme-color-white);
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: normal;
+            text-transform: uppercase;
+        }
+        &.gray-sub-title {
+            background-color: var(--theme-color-gray);
+            span {
+                color: var(--text-color);
+            }
+        }
+    }
+    .title {
+        color: var(--theme-color-white);
+        font-size: 60px;
+        font-weight: 500;
+        line-height: 1.2;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        &.black-title {
+            color: var(--theme-color2);
+        }
+        @include media-breakpoint-down(xl) {
+            font-size: 52px;
+        }
+        @include media-breakpoint-down(md) {
+            font-size: 45px;
+        }
+    }
+}
+.sass-section-title {
+    position: relative;
+    .sub-title {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        position: relative;
+        span {
+            font-size: 20px;
+            font-weight: 600;
+            text-transform: capitalize;
+            background: linear-gradient(270deg, #1aafd8 0%, #3055eb 49.19%, #b443ff 100%);
+
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    }
+    .title {
+        color: var(--theme-color-white);
+        font-size: 50px;
+        font-weight: 600;
+        line-height: 60px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        @include media-breakpoint-down(xl) {
+            font-size: 45px;
+            line-height: 45px;
+        }
+        @include media-breakpoint-down(md) {
+            font-size: 40px;
+            line-height: 45px;
+        }
+    }
+}
+.it-section-title,
+.fa-section-title,
+.mc-section-title,
+.bc-section-title {
+    position: relative;
+    .sub-title {
+        color: var(--theme-color1);
+        font-size: 16px;
+        font-weight: 400;
+        letter-spacing: 4.8px;
+        text-transform: uppercase;
+        &.white-sub-title {
+            color: var(--theme-color-white);
+        }
+    }
+    .title {
+        color: var(--theme-color1);
+        font-size: 50px;
+        font-weight: 500;
+        line-height: 1.2;
+        margin-top: 10px;
+        @include media-breakpoint-down(md) {
+            font-size: 45px;
+        }
+        &.white-title {
+            color: var(--theme-color-white);
+        }
+    }
+}
+.bc-section-title {
+    .title {
+        font-size: 50px;
+        font-weight: 500;
+        line-height: 1.2;
+        letter-spacing: -1.5px;
+    }
+}
+.mc-section-title {
+    .title {
+        letter-spacing: -1.5px;
+    }
+}
+.fa-section-title {
+    .sub-title {
+        color: var(--theme-color2);
+    }
+    .title {
+        color: var(--theme-color2);
+        letter-spacing: -1.5px;
+    }
+}
+.it-section-title {
+    .title {
+        letter-spacing: -1.5px;
+    }
+}
+.section-title-area {
+    @include flex-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    row-gap: 30px;
+}
+.text_invert > div {
+    background-image: linear-gradient(to right, rgb(15, 15, 17) 50%, rgb(126, 133, 150) 50%);
+    background-size: 200% 100%;
+    background-position-x: 100%;
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+.text_invert-2 > div {
+    background-image: linear-gradient(to right, rgb(255, 255, 255) 50%, rgb(126, 133, 150) 50%);
+    background-size: 200% 100%;
+    background-position-x: 100%;
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+}
